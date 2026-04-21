@@ -1,0 +1,9 @@
+{
+  "name": "claudepluginhub-owner-test-plugin",
+  "version": "0.1.0",
+  "description": "Temporary test plugin for ClaudePluginHub owner verification.",
+  "author": "heiberik",
+  "license": "MIT",
+  "keywords": ["test", "owner-verification"],
+  "commands": ["commands/hello-owner-test.md"]
+}
